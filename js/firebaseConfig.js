@@ -1,35 +1,43 @@
-// Import fungsi utama dari Firebase untuk menghubungkan aplikasi web kita
+// =====================================================
+// 🔹 Import modul utama dari Firebase
+// =====================================================
+// Digunakan untuk menghubungkan aplikasi web dengan layanan Firebase
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.13.1/firebase-app.js";
-
-// Import fungsi untuk menggunakan layanan Firestore (database dari Firebase)
 import { getFirestore } from "https://www.gstatic.com/firebasejs/10.13.1/firebase-firestore.js";
+import { getAnalytics } from "https://www.gstatic.com/firebasejs/10.13.1/firebase-analytics.js";
 
-// ===============================
-// 🔹 Data konfigurasi Firebase
-// ===============================
-// Bagian ini berisi "kunci penghubung" antara project web kita dan project Firebase di akun Google.
-// Semua informasi di bawah otomatis dibuat saat kita buat project di Firebase Console.
+// =====================================================
+// 🔹 Konfigurasi Firebase (dari project barumu)
+// =====================================================
+// Data di bawah ini otomatis dibuat oleh Firebase saat kamu membuat project.
+// Berfungsi sebagai “kunci penghubung” antara web dan project Firebase.
 const firebaseConfig = {
-  apiKey: "AIzaSyBy_iuzlILiHDpVCyLzLjS_osum6O3xYfU",              // kunci API untuk izin akses project
-  authDomain: "input-nilai-mahasiswa-83912.firebaseapp.com",      // alamat autentikasi project
-  projectId: "input-nilai-mahasiswa-83912",                       // ID unik project Firebase
-  storageBucket: "input-nilai-mahasiswa-83912.firebasestorage.app", // tempat menyimpan file (jika ada)
-  messagingSenderId: "648628080019",                              // ID untuk fitur pesan (jarang dipakai di web sederhana)
-  appId: "1:648628080019:web:dcd17feb74667af1f8ac66",             // ID unik aplikasi web
-  measurementId: "G-8MJV6W6D4Z"                                   // ID untuk pelacakan analitik
+  apiKey: "AIzaSyDNTKYXTdwzQ6nNHWSwjNG_RJ5dgXZN__Y",             // Kunci API untuk akses ke project Firebase
+  authDomain: "input-nilai-mahasiswa-5c40b.firebaseapp.com",      // Domain autentikasi Firebase
+  projectId: "input-nilai-mahasiswa-5c40b",                       // ID unik project Firebase
+  storageBucket: "input-nilai-mahasiswa-5c40b.firebasestorage.app", // Tempat penyimpanan file (opsional)
+  messagingSenderId: "388499177901",                              // ID untuk fitur pesan Firebase (opsional)
+  appId: "1:388499177901:web:8561cfb364d3435d806124",             // ID unik aplikasi web
+  measurementId: "G-T548VMS76B"                                   // ID untuk pelacakan analitik (opsional)
 };
 
-// ===============================
-// 🔹 Mengaktifkan koneksi aplikasi ke Firebase
-// ===============================
-// Perintah ini untuk menghubungkan website kita ke project Firebase menggunakan konfigurasi di atas.
+// =====================================================
+// 🔹 Inisialisasi koneksi aplikasi ke Firebase
+// =====================================================
+// Menghubungkan aplikasi web kita ke project Firebase di atas
 const app = initializeApp(firebaseConfig);
 
-// ===============================
-// 🔹 Mengaktifkan akses ke database Firestore
-// ===============================
-// "db" ini ibarat pintu utama untuk berkomunikasi dengan database di Firebase.
+// =====================================================
+// 🔹 Inisialisasi layanan Firestore dan Analytics
+// =====================================================
+// Firestore digunakan sebagai database utama,
+// sedangkan Analytics untuk memantau aktivitas pengguna (opsional)
 const db = getFirestore(app);
+const analytics = getAnalytics(app);
 
-// Ekspor "db" supaya bisa dipakai di file lain (misalnya dataService.js)
+// =====================================================
+// 🔹 Ekspor koneksi database
+// =====================================================
+// Variabel "db" diekspor agar bisa digunakan di file lain,
+// misalnya untuk membaca atau menulis data ke Firestore.
 export { db };

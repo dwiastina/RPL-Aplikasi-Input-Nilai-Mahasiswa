@@ -1,6 +1,6 @@
 // Fungsi untuk menampilkan data mahasiswa ke dalam tabel di halaman lihat-data
 export function renderTable(data) {
-  // Ambil elemen tabel dari halaman (tempat data akan ditampilkan)
+  // Ambil elemen tabel dari halaman (tempat data yang akan ditampilkan)
   const tabel = document.getElementById("isiTabel");
 
   // Jika elemen tabel tidak ditemukan (misal bukan di halaman lihat-data), hentikan fungsi

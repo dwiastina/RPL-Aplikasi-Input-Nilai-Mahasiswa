@@ -13,7 +13,7 @@ import { renderTable, resetForm } from "./uiHandler.js";
 // ===============================
 export async function simpanDataMahasiswa(nim, nama, matkul, nilai) {
   
-  // Cek dulu apakah semua input valid (tidak kosong, format benar, dll)
+  // Cek dahulu apakah semua input valid (tidak kosong, format benar, dll)
   if (validasiInput(nim, nama, matkul, nilai)) {
     
     // Kalau valid → simpan data ke Firebase

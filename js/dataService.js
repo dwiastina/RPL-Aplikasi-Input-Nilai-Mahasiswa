@@ -10,7 +10,7 @@ import { collection, doc, setDoc, getDocs }
 const colRef = collection(db, "mahasiswa");
 
 // ====================
-// 🔹 Fungsi untuk MENYIMPAN atau MEMPERBARUI data ke Firebase
+// 🔹 Fungsi untuk MENYIMPAN atau MEMPERBARUI data ke dalam Firebase
 // ====================
 export async function createData(nim, nama, matkul, nilai) {
   try {

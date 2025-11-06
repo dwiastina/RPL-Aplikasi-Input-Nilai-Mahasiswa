@@ -1,5 +1,5 @@
 // Import dua fungsi utama dari file logic.js
-// - simpanDataMahasiswa → untuk menyimpan data ke Firebase
+// - simpanDataMahasiswa → untuk menyimpan data ke dalam Firebase
 // - tampilkanData → untuk menampilkan semua data mahasiswa di tabel
 import { simpanDataMahasiswa, tampilkanData } from "./logic.js";
 

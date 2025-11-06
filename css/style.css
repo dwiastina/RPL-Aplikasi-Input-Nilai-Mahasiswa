@@ -38,7 +38,7 @@
 
 /* Link navigasi (menu kanan) */
 .nav-links a {
-  text-decoration: none;                /* Hilangkan garis bawah */
+  text-decoration: none;                /* Menghilangkan garis bawah */
   color: #444;
   margin-left: 20px;                    /* Jarak antar menu */
   font-weight: 500;

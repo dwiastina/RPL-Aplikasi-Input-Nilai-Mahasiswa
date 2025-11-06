@@ -1,6 +1,6 @@
 # Aplikasi Input Nilai Mahasiswa 
 Code Lab RPL - Pertemuan 9 (Implementation & Testing Phase)  
-Dibuat oleh: **Jihan Nabillah**
+Dibuat oleh: **Dwi Astina**
 
 ## Teknologi
 - HTML, CSS, JavaScript  
